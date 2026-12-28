@@ -137,3 +137,6 @@ footer { border-top:1px solid var(--line); color:var(--muted); padding:15px 0 24
   .hero img{ grid-column:1; grid-row:1; width:88px; height:88px; margin:0; }
   .hero .intro{ grid-column:1; grid-row:2; min-width:0; }
 }
+
+/* hero with no logo: one full-width column, no empty gutter */
+.hero.hero--solo{ grid-template-columns:minmax(0,1fr); }
